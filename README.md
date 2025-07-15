@@ -19,7 +19,6 @@ README này có sẵn bằng tiếng Anh và tiếng Việt. Vui lòng mở rộ
 
 ZStyle Shop is designed to provide a seamless and modern online shopping experience for fashion enthusiasts. From browsing a curated collection of apparel to a secure checkout process and order tracking, ZStyle Shop aims to be a go-to destination for quality clothing. The platform also includes a robust administration system for efficient business management.
 
-*(Note: For a live demo, you would need to deploy this project to a web hosting service. The instructions below are for local setup.)*
 
 ## ✨ Key Features
 
@@ -32,7 +31,7 @@ ZStyle Shop is designed to provide a seamless and modern online shopping experie
 *   **Engagement & Information:** A news/blog section for updates, an "About Us" page, a contact form, and company policy information.
 
 ### 🛍️ Customer Interface (Screenshots)
-*Lưu ý: Thay thế các đường dẫn `screenshot/*.png` bằng đường dẫn thực tế đến các tệp ảnh chụp màn hình của bạn.*
+
 
 |                 Home Page                 |                  Product Page                  |                Product Detail Page                |
 | :---------------------------------------: | :--------------------------------------------: | :-----------------------------------------------: |
@@ -53,7 +52,7 @@ ZStyle Shop is designed to provide a seamless and modern online shopping experie
 *   **Content Management:** Manage news articles and user comments.
 
 ### ⚙️ Admin Interface (Screenshots)
-*Lưu ý: Thay thế các đường dẫn `screenshot/*.png` bằng đường dẫn thực tế đến các tệp ảnh chụp màn hình của bạn.*
+
 
 |               Admin Dashboard                |                   Manage Products                    |                     Manage Orders                     |
 | :------------------------------------------: | :--------------------------------------------------: | :---------------------------------------------------: |
@@ -116,7 +115,7 @@ This work is licensed under a [Creative Commons Attribution-NonCommercial 4.0 In
 
 ZStyle Shop được thiết kế để cung cấp trải nghiệm mua sắm trực tuyến liền mạch và hiện đại cho những người yêu thích thời trang. Từ việc duyệt qua bộ sưu tập áo quần được tuyển chọn kỹ lưỡng đến quy trình thanh toán an toàn và theo dõi đơn hàng, ZStyle Shop đặt mục tiêu trở thành điểm đến tin cậy cho các sản phẩm thời trang chất lượng. Nền tảng này cũng bao gồm một hệ thống quản trị mạnh mẽ để quản lý kinh doanh hiệu quả.
 
-*(Lưu ý: Để có bản demo trực tuyến, bạn cần triển khai dự án này lên một dịch vụ lưu trữ web. Hướng dẫn bên dưới dành cho việc cài đặt trên máy cục bộ.)*
+
 
 ## ✨ Các Tính năng Chính
 
@@ -129,7 +128,7 @@ ZStyle Shop được thiết kế để cung cấp trải nghiệm mua sắm tr�
 *   **Tương tác & Thông tin:** Mục tin tức/blog để cập nhật thông tin, trang "Giới thiệu", biểu mẫu liên hệ và thông tin chính sách của công ty.
 
 ### 🛍️ Giao diện Khách hàng (Ảnh chụp màn hình)
-*Lưu ý: Thay thế các đường dẫn `screenshot/*.png` bằng đường dẫn thực tế đến các tệp ảnh chụp màn hình của bạn.*
+
 
 |                 Trang Chủ                 |                Trang Sản Phẩm                 |              Trang Chi Tiết Sản Phẩm              |
 | :---------------------------------------: | :-------------------------------------------: | :-----------------------------------------------: |
@@ -150,7 +149,7 @@ ZStyle Shop được thiết kế để cung cấp trải nghiệm mua sắm tr�
 *   **Quản lý Nội dung:** Quản lý các bài viết tin tức và bình luận của người dùng.
 
 ### ⚙️ Giao diện Quản trị (Ảnh chụp màn hình)
-*Lưu ý: Thay thế các đường dẫn `screenshot/*.png` bằng đường dẫn thực tế đến các tệp ảnh chụp màn hình của bạn.*
+
 
 |             Bảng điều khiển Admin             |                 Quản lý Sản phẩm                 |                   Quản lý Đơn hàng                    |
 | :------------------------------------------: | :-----------------------------------------------: | :---------------------------------------------------: |
